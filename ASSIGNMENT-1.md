@@ -1,0 +1,7 @@
+# **WELCOME PAGE**
+## **BOMBERMAN**
+
+Bomberman is an arcade game created by Hudson Soft. It concerns a robot that needs to find its way out of a maze while dodging adversaries. Doors that provide access to different rooms are located beneath rocks, which Bomberman needs to blow up using bombs. Certain items can enhance bombs, like the Fire ability, which increases the range of his bombs.
+
+![Bomberman GIF](https://64.media.tumblr.com/0c6157352feea81d5c215129b650e5ab/tumblr_oginxvFCXl1u8iryno1_500.gif)
+
