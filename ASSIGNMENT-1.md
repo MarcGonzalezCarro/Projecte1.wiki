@@ -5,3 +5,8 @@ Bomberman is an arcade game created by Hudson Soft. It concerns a robot that nee
 
 ![Bomberman GIF](https://64.media.tumblr.com/0c6157352feea81d5c215129b650e5ab/tumblr_oginxvFCXl1u8iryno1_500.gif)
 
+## **TEAM MEMBERS**
+
+* Marc González 
+* Lluís Cazorla
+* Santiago Álvarez
