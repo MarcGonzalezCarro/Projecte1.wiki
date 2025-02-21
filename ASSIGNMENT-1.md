@@ -40,7 +40,7 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 
 # **DESIGN**
 ## **NARRATIVE STRUCTURE**
-
+"Bomberman" (the character of the game) worked tirelessly crafting bombs in an underground facility, yet he yearned for freedom, prompting him to devise his escape. 
 ## **ANALYSIS OF LEVELS**
 
 ## **GAMEPLAY**
