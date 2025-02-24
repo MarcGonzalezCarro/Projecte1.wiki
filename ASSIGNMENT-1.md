@@ -171,7 +171,6 @@ The NES version of Bomberman was originally controlled via the NES controller wi
 ![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-Start.png) Use to start the game. Press during play to pause. Press again to resume play.
 
 
-
 # **UI**
 
 ## **WORKFLOW OF MENUS**
