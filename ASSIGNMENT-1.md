@@ -158,6 +158,18 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 * Player Death: If the player is hit by an enemy or caught in a bomb blast, they lose a life and must restart the level.
 
 ## **CONTROLS**
+The NES version of Bomberman was originally controlled via the NES controller with a cross-shaped joypad and two action buttons. The basic description of game controls is summarized in the table below. Detailed description of how to play this game can be found a in the attached game manual. Please note that individual gamepad buttons are emulated by different keys on your PC keyboard depending on the settings of your online emulator (see the table next to the game).
+
+![](https://www.retrogames.cz/grafika/NES/Nintendo-Dpad-Neutral.png) Use the direction pad to direct Bomberman in any one of the four cardinal directions.
+
+![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-A.png) Press the A button to drop a bomb on the tile that Bomberman is currently standing on. If Bomberman does not possess the Detonator power-up, the bomb will self destruct after a couple of seconds.
+
+![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-B.png) Only used if you have the Detonator power-up. Press the B button to detonate the oldest bomb that you have remaining on the screen.
+
+![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-Select.png) Press Select on the title screen menu to choose between a new game and a continuation of an old game.
+
+![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-Start.png) Use to start the game. Press during play to pause. Press again to resume play.
+
 
 
 # **UI**
