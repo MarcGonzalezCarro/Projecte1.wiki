@@ -103,6 +103,59 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 ![](https://i.etsystatic.com/20045686/r/il/b13eac/2301248245/il_794xN.2301248245_89bz.jpg)
 
 ## **GAMEPLAY**
+### Gameplay Mechanics
+* Objective: The player must navigate through each level, defeat all enemies, and find the exit hidden under a block to progress to the next stage.
+
+### Rules and Mechanics
+* Movement: The player can move up, down, left, and right within the grid-like maze.
+
+* Bomb Placement: The player can place bombs to destroy walls and enemies. Bombs explode in a cross-shaped pattern after a few seconds.
+
+* Enemies: Each level contains various enemies that move through the maze and can eliminate the player if touched.
+
+* Exit: The exit to the next level is hidden under one of the soft blocks and is revealed by destroying it with a bomb.
+
+* Power-Ups: Certain blocks can be destroyed to reveal power-ups, which enhance the player's abilities.
+
+### Objects
+> Player Characters:
+
+* Bomberman: The player's avatar, capable of moving and placing bombs.
+
+> Non-Player Characters:
+
+* Enemies: Various enemy types with different movement patterns and behaviors.
+
+> Room Objects:
+
+* Walls: Indestructible blocks that form the maze layout.
+
+* Soft Blocks: Destructible blocks that can be destroyed with bombs to clear a path or reveal items.
+
+* Doors: The exit to the next level, revealed by destroying a specific soft block.
+
+> Scoring/Health Objects:
+
+* Power-Ups: Items that enhance the player's abilities, such as increased bomb count, bomb blast radius, or speed.
+
+* Score Items: Collectible items that increase the player's score.
+
+> Controller Objects:
+
+* Bombs: Placed by the player to destroy soft blocks and enemies. Bombs have a timer and explode in a cross-shaped pattern.
+
+### Events and Actions
+* Bomb Placement: When the player places a bomb, it is positioned in the current grid cell and starts a timer.
+
+* Bomb Explosion: After the timer expires, the bomb explodes, destroying any soft blocks and enemies in its blast radius. The player must avoid the blast to survive.
+
+* Enemy Movement: Enemies move according to their specific patterns and can change direction based on maze layout and player proximity.
+
+* Item Collection: When the player collects a power-up or score item, the corresponding effect is applied (e.g., increased speed, additional bombs).
+
+* Level Completion: When all enemies are defeated and the exit is found, the player advances to the next level.
+
+* Player Death: If the player is hit by an enemy or caught in a bomb blast, they lose a life and must restart the level.
 
 ## **CONTROLS**
 
