@@ -42,6 +42,65 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 ## **NARRATIVE STRUCTURE**
 "Bomberman" (the character of the game) worked tirelessly crafting bombs in an underground facility, yet he yearned for freedom, prompting him to devise his escape. 
 ## **ANALYSIS OF LEVELS**
+**Power-Ups:**
+* Fire - Increase the bomb blast radius.
+
+* Full Fire - Increase bomb blast radius to maximum.
+
+* Fire Down - Decrease the bomb blast radius.
+
+* Bomb-Up - Increase the number of bombs that can be set at one time.
+
+* Bomb Down - Decrease the number of bombs that can be set at one time.
+
+* Skate - Increase the movement speed of the player.
+
+* Geta/Speed Down - Decrease the movement speed of the player.
+
+* Pierce Bomb - Bomb blast will pass through as many Soft Blocks as the fire level will allow.
+
+* Rubber Bomb - Bomb that bounces around when kicked, punched or thrown.
+
+* Kick - Allow the player to kick bombs away from them.
+
+* Boxing Glove - Allow the player to punch bombs away from them.
+
+* Power Glove - Allow the player to lift bombs and throw them away, and increase their size in some games.
+
+* Skull - Add a disease effect to the player.
+
+** Enemies: (not in order) **
+* Ballom: They are slow, but just as their predecessor their movement can be very unpredictable. However, they will hunt for the ball. They are connected to the bombing energy and will be created when the end of the stage is bombarded, which contains on or when the startup is destroyed. It will do a player over the collision. They get 1 hit to win and score 100 points.
+
+![](https://i.etsystatic.com/20045686/r/il/14a030/2301248133/il_794xN.2301248133_ki7r.jpg)
+
+* Pontan: Pontan moves very quickly, passes through soft blocks and constantly persecuted the player. It is the fastest and most dangerous enemy in the game. They are connected to the invincibility and appear as such a ball is blown up, or the level outlet with this switch on the ball or worse if the timer reaches zero. It will do a player over the collision.
+
+![](https://i.etsystatic.com/20045686/r/il/345383/2253646324/il_794xN.2253646324_kegz.jpg)
+
+* Minvo: They move like Onil, except moderately faster, where their speed is slower than pass and Pontan. They look like orange-smiling faces with bush teeth and often open their mouths and lift their eyes. They occur after Dahl, who made their debut in Stage 4. They often persecute the ball if he is nearby, even if they are stuck if he is hiding nearby. They are connected with soft block permeability and will appear when the stage output is bombarded, which contains on or when the startup is destroyed.
+
+![](https://i.etsystatic.com/20045686/r/il/5144a5/2253646266/il_794xN.2253646266_n6a8.jpg)
+
+* Pass: Pass moves faster than most eight enemies, making it the second fastest enemy, which is only rivaled by a Pontan but cannot pass soft blocks. This is often haunted by the ball. Its behavior and appearance look like a kind of Minvo, which leads to both enemies somehow related to brothers, although passes have ears, white cheek fur and hands and is a tiger. However, unlike the Minvo, the pass is smarter and always chases the balls if it comes to the face. This is due to a refractory switch and appears as the ball is blown up, or the level outlet with this power up, which occurs in the bombing. In a collision, it will hurt the ball. To defeat, it requires 1 impact and results in 4000 points.
+
+![](https://i.etsystatic.com/20045686/r/il/0abea2/2253646296/il_794xN.2253646296_asxd.jpg)
+
+* Onils: Onils moves quickly and accidentally. It will persecute the ball when he is nearby. Probably not stuck in the walls and can be incredibly cumbersome. This is the second enemy that has come across. Onils is associated with fire starts, and since such a spawning when a bombarded stage list containing on, or when the startup is destroyed. In a collision, it will hurt the ball. To defeat, it requires 1 impact and gives 200 points.
+
+![](https://i.etsystatic.com/20045686/r/il/b68ec4/2301248111/il_794xN.2301248111_euiy.jpg)
+
+* Dahl: It debuts in Stage 3 after Onils and often appears in phases. It moves at a slightly fast speed equal to the Onils speed, with a rebound animation. Dahl is not wise, and sometimes it seems to be even less intelligent than Balloms because they won without hearing Bomberman and preferring to move from left to right and sometimes move up and down. They are often stuck in the walls. Dahl is associated with speed increases, and as such will cause when the stage list containing on, bombard is bombarded or when the startup is destroyed. Since this switch is only found in Stage 4, it can easily miss players. They get 1 hit to win and score 400 points.
+
+![](https://i.etsystatic.com/20045686/r/il/a4570b/2253646246/il_794xN.2253646246_m99m.jpg)
+
+* Doria: Doria appears as an enemy in Bomberman. It is a slower-moving enemy playing as it moves more slowly than all other 7 enemies, but it can move through soft blocks. It's blue, just like Onil. Dorias are very smart because they will often try to hunt the ball and tend to avoid the balls. Doria is connected to the remote control, and as a spawning of the stage, when the stage outlet is bombed, or when the startup is destroyed. It debuts in Stage 7, where two appears at once, but it may be in Stage 3. Doria will hurt the player with a collision. To defeat, it requires 1 hit and results in 1000 points.
+
+![](https://i.etsystatic.com/20045686/r/il/08035f/2253646384/il_794xN.2253646384_3cpo.jpg)
+
+* Ovape: Ovape is usually pink to a red ghost octopus moving through soft blocks. They face Dorias, with one Ovape debut in Stage 10. They occasionally drive after Bomberman, but for the most part they tend to ignore the player. They are connected to the ball pass energy, and they will appear when the stage output containing the on -on, or when the switch is destroyed. This means that they can happen already in Stage 9. Ovape hurts the player in a collision. They get 1 hit to win and score 2000 points.
+
+![](https://i.etsystatic.com/20045686/r/il/b13eac/2301248245/il_794xN.2301248245_89bz.jpg)
 
 ## **GAMEPLAY**
 
