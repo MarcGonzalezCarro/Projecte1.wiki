@@ -14,8 +14,7 @@
 ](https://github.com/MarcGonzalezCarro/Projecte1/wiki/UI#hud-analysis)
    * [SPRITE OF UI ELEMENTS](https://github.com/MarcGonzalezCarro/Projecte1/wiki/UI#sprite-of-ui-elements)
 4. [AUDIO](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO)
-   * [MUSIC](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#music)
-   * [FX](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#fx)
+   * [MUSIC/FX](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#music/fx)
 5. [ART](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART)
    * [MOOD ANALYSIS
 ](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART#mood-analysis)
