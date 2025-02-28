@@ -69,7 +69,7 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 
 * Skull - Add a disease effect to the player.
 
-** Enemies: (not in order) **
+**Enemies: (not in order)**
 * Ballom: They are slow, but just as their predecessor their movement can be very unpredictable. However, they will hunt for the ball. They are connected to the bombing energy and will be created when the end of the stage is bombarded, which contains on or when the startup is destroyed. It will do a player over the collision. They get 1 hit to win and score 100 points.
 
 ![](https://i.etsystatic.com/20045686/r/il/14a030/2301248133/il_794xN.2301248133_ki7r.jpg)
