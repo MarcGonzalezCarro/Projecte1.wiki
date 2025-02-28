@@ -1,6 +1,4 @@
-## **MUSIC**
-
-## **FX**
+## **MUSIC/FX**
 [01. Title Screen.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/01.%20Title%20Screen.mp3)
 
 [02. Stage Start.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/02.%20Stage%20Start.mp3)
