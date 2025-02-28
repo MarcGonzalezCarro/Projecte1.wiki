@@ -21,8 +21,8 @@ Bomberman is an arcade game created by Hudson Soft. It concerns a robot that nee
 
 * [UI](https://github.com/MarcGonzalezCarro/Projecte1/wiki/UI)
 
-* [AUDIO]
+* [AUDIO](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO)
 
-* [ART]
+* [ART](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART)
 
-* [WEBOGRAPHY]
+* [WEBOGRAPHY](https://github.com/MarcGonzalezCarro/Projecte1/wiki/WEBOGRAPHY)
