@@ -16,7 +16,6 @@
 4. [AUDIO](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO)
    * [MUSIC](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#music)
    * [FX](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#fx)
-   * [Individual links to all the files in WAV and OGG format](https://github.com/MarcGonzalezCarro/Projecte1/wiki/AUDIO#individual-links-to-all-the-files-in-wav-and-ogg-format)
 5. [ART](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART)
    * [MOOD ANALYSIS
 ](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART#mood-analysis)
