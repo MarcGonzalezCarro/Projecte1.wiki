@@ -16,6 +16,4 @@
 * **Enemy Count:** This shows the number of enemies remaining in the level. It's usually found near the timer.
 
 ## **SPRITE OF UI ELEMENTS**
-![](https://www.spriters-resource.com/resources/sheets/52/55288.png?updated=1460960740)
 
-![](https://www.spriters-resource.com/resources/sheets/8/7884.png?updated=1536535237)
