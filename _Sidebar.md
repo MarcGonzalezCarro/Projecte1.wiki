@@ -24,5 +24,4 @@
    * [SPRITES](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART#sprites)
    * [LEVEL ART
 ](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART#level-art)
-   * [Only use power of two image resolutions (256x256, 128x64, etc.).](https://github.com/MarcGonzalezCarro/Projecte1/wiki/ART#only-use-power-of-two-image-resolutions-256x256-128x64-etc)
 6. [WEBOGRAPHY](https://github.com/MarcGonzalezCarro/Projecte1/wiki/WEBOGRAPHY)
