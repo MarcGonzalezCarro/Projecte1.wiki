@@ -1,31 +1,3 @@
-# **WELCOME PAGE**
-## **BOMBERMAN**
-
-Bomberman is an arcade game created by Hudson Soft. It concerns a robot that needs to find its way out of a maze while dodging adversaries. Doors that provide access to different rooms are located beneath rocks, which Bomberman needs to blow up using bombs. Certain items can enhance bombs, like the Fire ability, which increases the range of his bombs.
-
-![Bomberman GIF](https://64.media.tumblr.com/0c6157352feea81d5c215129b650e5ab/tumblr_oginxvFCXl1u8iryno1_500.gif)
-
-## **TEAM MEMBERS**
-
-* Marc González - MarcGonzalezCarro
-
-* Lluís Cazorla - LluisCazorla
-
-* Santiago Álvarez - Santi29996
-
-## **INDEX**
-* General analysis
-
-* Design
-
-* [UI](https://github.com/MarcGonzalezCarro/Projecte1/wiki/UI)
-
-* Audio
-
-* Art
-
-
-# **GENERAL ANALYSIS**
 ## **GENRE**
 It is a strategic and labyrinth game. Some similar games would be: 
 * _Blockade_ (1976): An arcade game where you draw a path to guide your character through a maze while avoiding obstacles and enemies. This maze game requires you to draw a path, similar to placing bombs in Bomberman to clear your way.
