@@ -1,4 +1,7 @@
 [HOME](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
+* [BOMBERMAN](https://github.com/MarcGonzalezCarro/Projecte1/wiki#bomberman)
+* [TEAM MEMBERS](https://github.com/MarcGonzalezCarro/Projecte1/wiki#team-members)
+* [INDEX](https://github.com/MarcGonzalezCarro/Projecte1/wiki#index)
 1. [GENERAL ANALYSIS](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS)
    * [GENRE](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS#genre)
    * [HISTORY](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS#history)
