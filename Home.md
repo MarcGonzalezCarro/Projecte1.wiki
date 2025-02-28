@@ -15,12 +15,14 @@ Bomberman is an arcade game created by Hudson Soft. It concerns a robot that nee
 * Santiago Álvarez - Santi29996
 
 ## **INDEX**
-* General analysis
+* [GENERAL ANALYSIS]
 
-* Design
+* [DESIGN]
 
-* UI
+* [UI]
 
-* Audio
+* [AUDIO]
 
-* Art
+* [ART]
+
+* [WEBOGRAPHY]
