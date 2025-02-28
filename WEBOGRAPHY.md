@@ -6,3 +6,5 @@
 
 * [https://mundonintendo.fandom.com/es/wiki/Videojuegos_de_laberinto](https://mundonintendo.fandom.com/es/wiki/Videojuegos_de_laberinto)
 
+* [https://www.spriters-resource.com/nes/bomberman/](https://www.spriters-resource.com/nes/bomberman/)
+
