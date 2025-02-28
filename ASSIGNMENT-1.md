@@ -198,3 +198,12 @@ The NES version of Bomberman was originally controlled via the NES controller wi
 ## **LEVEL ART**
 
 ## **Only use power of two image resolutions (256x256, 128x64, etc.).**
+
+# **WEBOGRAPHY**
+* [https://bomberman.fandom.com/wiki/Main_Page](https://bomberman.fandom.com/wiki/Main_Page)
+
+* [https://www.retrogames.cz/play_085-NES.php](https://www.retrogames.cz/play_085-NES.php)
+
+* [https://noob.fandom.com/es/wiki/Bomberman](https://noob.fandom.com/es/wiki/Bomberman)
+
+* [https://mundonintendo.fandom.com/es/wiki/Videojuegos_de_laberinto](https://mundonintendo.fandom.com/es/wiki/Videojuegos_de_laberinto)
