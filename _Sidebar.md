@@ -1,3 +1,4 @@
+[HOME](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
 1. [GENERAL ANALYSIS](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS)
    * [GENRE](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS#genre)
    * [HISTORY](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS#history)
