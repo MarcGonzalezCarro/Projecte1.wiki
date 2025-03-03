@@ -8,11 +8,11 @@ Bomberman is an arcade game created by Hudson Soft. It concerns a robot that nee
 
 ## **TEAM MEMBERS**
 
-* Marc González - MarcGonzalezCarro
+* Marc González - [MarcGonzalezCarro](https://github.com/MarcGonzalezCarro)
 
-* Lluís Cazorla - LluisCazorla
+* Lluís Cazorla - [LluisCazorla](https://github.com/LluisCazorla)
 
-* Santiago Álvarez - Santi29996
+* Santiago Álvarez - [Santi29996](https://github.com/Santi29996)
 
 ## **INDEX**
 * [GENERAL ANALYSIS](https://github.com/MarcGonzalezCarro/Projecte1/wiki/GENERAL-ANALYSIS)
