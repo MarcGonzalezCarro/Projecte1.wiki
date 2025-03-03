@@ -18,3 +18,17 @@
 [09. Miss.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/09.%20Miss.mp3)
 
 [10. Game Over.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/10.%20Game%20Over.mp3)
+
+[SFX 1.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%201.mp3)
+
+[SFX 2.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%202.mp3)
+
+[SFX 3.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%203.mp3)
+
+[SFX 4.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%204.mp3)
+
+[SFX 5.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%205.mp3)
+
+[SFX 6.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%206.mp3)
+
+[SFX 7.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%207.mp3)
