@@ -13,3 +13,5 @@ Regarding the concept art, Bomberman's design drew inspiration from the robotic 
 ![](https://www.spriters-resource.com/resources/sheets/106/109160.png?updated=1536431798)
 ## **LEVEL ART**
 ![](https://randomhoohaas.flyingomelette.com/spr/bomberman/BombermanPCE-tiles.png)
+
+Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
