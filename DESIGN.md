@@ -2,6 +2,22 @@
 "Bomberman" (the character of the game) worked tirelessly crafting bombs in an underground facility, yet he yearned for freedom, prompting him to devise his escape. 
 ## **ANALYSIS OF LEVELS**
 **Power-Ups:**
+* Bomb Up: To drop 10 bombs.
+
+* Fire Up: To increase the radius of bombs explotion. 
+
+* Speed Up: To make Bomberman faster at movement.
+
+* Remote Control: To detonate the bombs when you want.
+
+* Wall Pass: To pass through walls.
+
+* Bomb Pass: To pass through bombs.
+
+* Flame Pass: To survive to bombs.
+
+* Invincible: During 30 seconds, neither bombs nor enemies affect Bomberman.
+
 
 
 **Enemies:**
