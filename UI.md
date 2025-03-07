@@ -14,3 +14,5 @@
 * **Power-Ups:** Icons representing the power-ups you've collected, such as increased bomb range or extra bombs, are displayed at the bottom of the screen.
 
 * **Enemy Count:** This shows the number of enemies remaining in the level. It's usually found near the timer.
+
+Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
