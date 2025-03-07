@@ -38,6 +38,32 @@ Invincible: During 30 seconds, neither bombs nor enemies affect Bomberman.
 ![](https://static.wikia.nocookie.net/bomberman/images/7/75/FAMICOM_Item8.png/revision/latest?cb=20220518105750)
 
 
+**Achievments:**
+
+B Panel: Find and walk over the Exit without defeating any enemies. Worth 10,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/f/fd/BPanelNESItem.png/revision/latest?cb=20111122061953)
+
+Goddess: After you defeat all the enemies, walk around the outer ring of the map. Worth 20,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/5/55/GoddessNESItem.png/revision/latest?cb=20111122062024)
+
+Cola: Without defeating any enemies, find and walk over the Exit, and keep walking without letting go of the D-Pad for roughly 15 seconds. Worth 30,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/7/70/ColaNESItem.png/revision/latest?cb=20111122062001)
+
+Famicom: Defeat all the enemies, then detonate a 248 chain reaction with normal Bombs. Worth 500,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/1/10/FamicomNESItem.png/revision/latest?cb=20111122062017)
+
+Programmer Nakamoto: Defeat all the enemies without destroying any Soft Block. Worth 10,000,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/4/40/NakamotoNESItem.png/revision/latest?cb=20111122062032)
+
+Dezeniman: Destroy all the Soft Blocks without defeating any enemies, then bomb the Exit 3 times. Worth 20,000,000 points.
+
+![](https://static.wikia.nocookie.net/bomberman/images/6/63/DezenimanNESItem.png/revision/latest?cb=20111122062008)
+
 **Enemies:**
 * Ballom: They are slow, but just as their predecessor their movement can be very unpredictable. However, they will hunt for the ball. They are connected to the bombing energy and will be created when the end of the stage is bombarded, which contains on or when the startup is destroyed. It will do a player over the collision. They get 1 hit to win and score 100 points.
 
