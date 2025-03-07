@@ -14,4 +14,6 @@ Regarding the concept art, Bomberman's design drew inspiration from the robotic 
 ## **LEVEL ART**
 ![](https://randomhoohaas.flyingomelette.com/spr/bomberman/BombermanPCE-tiles.png)
 
+_Bomberman's level tileset_
+
 Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
