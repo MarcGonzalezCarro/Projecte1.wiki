@@ -10,10 +10,22 @@ It is a strategic and labyrinth game. Some similar games would be:
 
 ![](https://www.vgmpf.com/Wiki/images/d/dd/Labyrinth_-_FC_-_Hedge_Maze.png)
 ## **HISTORY**
-Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft for the Nintendo Entertainment System (NES). First released in 1985 in Japan and later in 1989 in the United States. The Bomberman series has a total of 34 games available on Xbox Series X, PS5, PC, PS4, Xbox One, Switch, Wii U, Android, iPhone, PS3, Wii, PSP, Xbox 360, NDS, N-Gage, PS2, GameCube, Dreamcast, Game Boy Advance and PS One. An entertaining formula that has lasted for decades and has evolved by focusing on multiplayer.
+Originally realised in 1983 known as _Bakudan Otoko_ for japanese computers here it was the first "Bomberman mechanic". In Europe was renamed as _Eric And The Floaters_.
+
+![](https://tiredoldhack.com/wp-content/uploads/2017/02/01-bomberman.png?w=300)
+
+_First "Bomberman" (1983)_
+
+Later was developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft for the Nintendo Entertainment System (NES). First released in 1985 in Japan and later in 1989 in the United States. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/NES-Console-Set.png/800px-NES-Console-Set.png)
 
 _Nintendo Enterteinment System (1983)_
+
+The Bomberman series has a total of 34 games available on Xbox Series X, PS5, PC, PS4, Xbox One, Switch, Wii U, Android, iPhone, PS3, Wii, PSP, Xbox 360, NDS, N-Gage, PS2, GameCube, Dreamcast, Game Boy Advance and PS One. An entertaining formula that has lasted for decades and has evolved by focusing on multiplayer.
+
+![](https://m.media-amazon.com/images/I/81fcZ9+1ejL.jpg)
+
+_Super Bomberman R 2 (Last Bomberman at the time, released for Nintendo Switch in 2023)._
 
 Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
