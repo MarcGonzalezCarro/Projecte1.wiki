@@ -3,7 +3,7 @@ Welcome to the Projecte1 wiki!
 ## **BOMBERMAN**
 ![](https://fi.zophar.net/soundcovers/nintendo-nes-nsf/thumbs_large/nes_bomberman.jpg)
 
-_USA NES box art_
+_USA Bomberman NES box art_
 
 
 Bomberman is an arcade game created by **Hudson Soft**. It concerns a robot that needs to find its way out of a maze while dodging adversaries. Doors that provide access to different rooms are located beneath rocks, which Bomberman needs to blow up using bombs. Certain items can enhance bombs, like the Fire ability, which increases the range of his bombs.
