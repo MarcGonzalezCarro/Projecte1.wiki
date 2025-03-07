@@ -104,3 +104,5 @@ The NES version of Bomberman was originally controlled via the NES controller wi
 ![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-Select.png) Press Select on the title screen menu to choose between a new game and a continuation of an old game.
 
 ![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-Start.png) Use to start the game. Press during play to pause. Press again to resume play.
+
+Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
