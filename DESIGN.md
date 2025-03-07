@@ -2,31 +2,7 @@
 "Bomberman" (the character of the game) worked tirelessly crafting bombs in an underground facility, yet he yearned for freedom, prompting him to devise his escape. 
 ## **ANALYSIS OF LEVELS**
 **Power-Ups:**
-* Fire - Increase the bomb blast radius.
 
-* Full Fire - Increase bomb blast radius to maximum.
-
-* Fire Down - Decrease the bomb blast radius.
-
-* Bomb-Up - Increase the number of bombs that can be set at one time.
-
-* Bomb Down - Decrease the number of bombs that can be set at one time.
-
-* Skate - Increase the movement speed of the player.
-
-* Geta/Speed Down - Decrease the movement speed of the player.
-
-* Pierce Bomb - Bomb blast will pass through as many Soft Blocks as the fire level will allow.
-
-* Rubber Bomb - Bomb that bounces around when kicked, punched or thrown.
-
-* Kick - Allow the player to kick bombs away from them.
-
-* Boxing Glove - Allow the player to punch bombs away from them.
-
-* Power Glove - Allow the player to lift bombs and throw them away, and increase their size in some games.
-
-* Skull - Add a disease effect to the player.
 
 **Enemies:**
 * Ballom: They are slow, but just as their predecessor their movement can be very unpredictable. However, they will hunt for the ball. They are connected to the bombing energy and will be created when the end of the stage is bombarded, which contains on or when the startup is destroyed. It will do a player over the collision. They get 1 hit to win and score 100 points.
