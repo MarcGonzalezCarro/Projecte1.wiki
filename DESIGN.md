@@ -3,6 +3,8 @@ The story of Bomberman is about a robot who works for an evil force in an underg
 
 ![](https://static.wikia.nocookie.net/bomberman/images/5/5b/End_2.png/revision/latest/scale-to-width-down/250?cb=20110308235349)
 
+_Bomberman ending_
+
 In fact, when you finish the NES version, Bomberman becomes human.
 
 ## **ANALYSIS OF LEVELS**
