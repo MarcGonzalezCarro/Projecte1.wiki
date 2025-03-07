@@ -32,3 +32,5 @@
 [SFX 6.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%206.mp3)
 
 [SFX 7.mp3](https://github.com/MarcGonzalezCarro/Projecte1/blob/main/AUDIO/SFX%207.mp3)
+
+Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
