@@ -13,3 +13,5 @@ It is a strategic and labyrinth game. Some similar games would be:
 Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft for the Nintendo Entertainment System (NES). First released in 1985 in Japan and later in 1989 in the United States. The Bomberman series has a total of 34 games available on Xbox Series X, PS5, PC, PS4, Xbox One, Switch, Wii U, Android, iPhone, PS3, Wii, PSP, Xbox 360, NDS, N-Gage, PS2, GameCube, Dreamcast, Game Boy Advance and PS One. An entertaining formula that has lasted for decades and has evolved by focusing on multiplayer.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/NES-Console-Set.png/800px-NES-Console-Set.png)
+
+Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
