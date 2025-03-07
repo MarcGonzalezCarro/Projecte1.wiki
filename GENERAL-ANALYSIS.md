@@ -10,7 +10,7 @@ It is a strategic and labyrinth game. Some similar games would be:
 
 ![](https://www.vgmpf.com/Wiki/images/d/dd/Labyrinth_-_FC_-_Hedge_Maze.png)
 ## **HISTORY**
-Originally realised in 1983 known as _Bakudan Otoko_ for japanese computers here it was the first "Bomberman mechanic". In Europe was renamed as _Eric And The Floaters_.
+Originally released in 1983 known as _Bakudan Otoko_ for japanese computers here it was the first "Bomberman mechanic". In Europe was renamed as _Eric And The Floaters_.
 
 ![](https://tiredoldhack.com/wp-content/uploads/2017/02/01-bomberman.png?w=300)
 
