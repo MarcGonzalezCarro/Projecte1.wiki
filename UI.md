@@ -1,5 +1,9 @@
 ## **WORKFLOW OF MENUS**
 ![](https://www.spriters-resource.com/resources/sheets/106/109159.png?updated=1536431415)
+
+* _USA version 1987 (Menu shown on the left)_
+* _Japan version 1985 (Menu shown on the right)_
+
 ## **HUD ANALYSIS**
 * **Score:** Located at the top-left corner, this displays your current score. Points are earned by defeating enemies and destroying blocks.
 
