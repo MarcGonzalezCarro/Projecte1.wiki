@@ -155,6 +155,8 @@ Dezeniman: Destroy all the Soft Blocks without defeating any enemies, then bomb 
 
 * Player Death: If the player is hit by an enemy or caught in a bomb blast, they lose a life and must restart the level.
 
+* Time Out: If you run out of time no matter how many enemies are remain, enemies will keep spamming from the exit, Pontans in particular.
+
 ## **CONTROLS**
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e2/NES-Controller-Flat.jpg)
 
