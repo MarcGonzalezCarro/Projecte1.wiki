@@ -14,4 +14,6 @@ Originally developed by Shinichi Nakamoto and Shigeki Fujiwara at Hudson Soft fo
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/NES-Console-Set.png/800px-NES-Console-Set.png)
 
+_Nintendo Enterteinment System (1983)_
+
 Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
