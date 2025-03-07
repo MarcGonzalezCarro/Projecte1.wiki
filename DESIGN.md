@@ -1,5 +1,7 @@
 ## **NARRATIVE STRUCTURE**
-"Bomberman" (the character of the game) worked tirelessly crafting bombs in an underground facility, yet he yearned for freedom, prompting him to devise his escape. 
+The story of Bomberman is about a robot who works for an evil force in an underground complex, and if he manages to get to the surface he will become a human.
+In fact, when you finish the NES version, Bomberman becomes human.
+
 ## **ANALYSIS OF LEVELS**
 **Power-Ups:**
 * Bomb Up: To drop 10 bombs.
