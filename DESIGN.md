@@ -4,22 +4,38 @@ In fact, when you finish the NES version, Bomberman becomes human.
 
 ## **ANALYSIS OF LEVELS**
 **Power-Ups:**
-* Bomb Up: To drop 10 bombs.
 
-* Fire Up: To increase the radius of bombs explotion. 
+Bomb Up: To drop 10 bombs.
 
-* Speed Up: To make Bomberman faster at movement.
+![](https://static.wikia.nocookie.net/bomberman/images/f/f0/FAMICOM_Item1.png/revision/latest?cb=20220515131218)
 
-* Remote Control: To detonate the bombs when you want.
+Fire Up: To increase the radius of bombs explotion. 
 
-* Wall Pass: To pass through walls.
+![](https://static.wikia.nocookie.net/bomberman/images/3/3f/FAMICOM_Item2.png/revision/latest?cb=20220515140000)
 
-* Bomb Pass: To pass through bombs.
+Speed Up: To make Bomberman faster at movement.
 
-* Flame Pass: To survive to bombs.
+![](https://static.wikia.nocookie.net/bomberman/images/6/63/FAMICOM_Item3.png/revision/latest?cb=20220515140015)
 
-* Invincible: During 30 seconds, neither bombs nor enemies affect Bomberman.
+Remote Control: To detonate the bombs when you want.
 
+![](https://static.wikia.nocookie.net/bomberman/images/0/09/FAMICOM_Item4.png/revision/latest?cb=20220518020254)
+
+Wall Pass: To pass through walls.
+
+![](https://static.wikia.nocookie.net/bomberman/images/b/ba/FAMICOM_Item5.png/revision/latest?cb=20220518105712)
+
+Bomb Pass: To pass through bombs.
+
+![](https://static.wikia.nocookie.net/bomberman/images/1/19/FAMICOM_Item6.png/revision/latest?cb=20220518105726)
+
+Flame Pass: To survive to bombs.
+
+![](https://static.wikia.nocookie.net/bomberman/images/3/3d/FAMICOM_Item7.png/revision/latest?cb=20220518105740)
+
+Invincible: During 30 seconds, neither bombs nor enemies affect Bomberman.
+
+![](https://static.wikia.nocookie.net/bomberman/images/7/75/FAMICOM_Item8.png/revision/latest?cb=20220518105750)
 
 
 **Enemies:**
