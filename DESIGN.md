@@ -113,6 +113,8 @@ In fact, when you finish the NES version, Bomberman becomes human.
 ## **CONTROLS**
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e2/NES-Controller-Flat.jpg)
 
+_NES Controller_
+
 ![](https://www.retrogames.cz/grafika/NES/Nintendo-Dpad-Neutral.png) To move Bomberman left, right, up or down in the map.
 
 ![](https://www.retrogames.cz/grafika/NES/Nintendo-Button-A.png) To drop the bomb.
