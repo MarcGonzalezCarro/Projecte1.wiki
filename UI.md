@@ -12,7 +12,7 @@ _Japan version 1985 (Menu shown on the right)_
 
 * **Stage Number:** This indicates the current stage or level you are on. It's typically displayed at the top-center of the screen.
 
-* **Timer:** Found at the top-right corner, the timer counts down the time you have to complete the level. If the timer runs out, more enemies will appear, making it harder to complete the stage.
+* **Timer:** Found at the top-right corner, the timer counts down the time you have to complete the level.
 
 * **Bomb Count:** This shows how many bombs you can place at one time. It's usually displayed near the bottom of the screen.
 
