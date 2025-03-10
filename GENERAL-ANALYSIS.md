@@ -28,4 +28,3 @@ The Bomberman series has a total of 34 games available on Xbox Series X, PS5, PC
 
 _Super Bomberman R 2 (Last Bomberman at the time, released for Nintendo Switch in 2023)._
 
-Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
