@@ -16,4 +16,3 @@ Regarding the concept art, Bomberman's design drew inspiration from the robotic 
 
 _Bomberman's level tileset_
 
-Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
