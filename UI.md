@@ -20,4 +20,3 @@ _Japan version 1985 (Menu shown on the right)_
 
 * **Enemy Count:** This shows the number of enemies remaining in the level. It's usually found near the timer.
 
-Return to [Home](https://github.com/MarcGonzalezCarro/Projecte1/wiki)
